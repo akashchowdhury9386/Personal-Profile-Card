@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .profile-card {
+            width: 350px;
+            background-color: white;
+            border: 2px solid #2563eb;
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .profile-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #2563eb;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #64748b;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .section {
+            background-color: #eff6ff;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .section h3 {
+            color: #1d4ed8;
+            margin-bottom: 8px;
+        }
+
+        .section p {
+            font-size: 13px;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .contact {
+            background-color: #1e40af;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .contact h3 {
+            margin-bottom: 10px;
+        }
+
+        .contact p {
+            font-size: 13px;
+            margin: 6px 0;
+        }
+
+        .footer {
+            margin-top: 18px;
+            color: #64748b;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <img src="profile.jpeg" alt="Profile Photo">
+
+        <h2>Akash Chowdhury</h2>
+        <p class="subtitle">CSE Student | Leading University</p>
+
+        <p class="intro">
+            Hello! I am Akash Chowdhury, a Computer
+            Science and Engineering student. I am
+            interested in programming, technology,
+            and learning new skills.
+        </p>
+
+        <div class="section">
+            <h3>Educational Information</h3>
+            <p>
+                <b>University:</b> Leading University<br>
+                <b>Department:</b> CSE<br>
+                <b>Batch:</b> 61
+            </p>
+        </div>
+
+        <div class="contact">
+            <h3>Contact Information</h3>
+            <p>Email: akashchowdhury9386@gmail.com</p>
+            <p>Phone: 01744888358</p>
+            <p>Location: Sylhet, Bangladesh</p>
+        </div>
+
+        <div class="footer">
+            © 2026 Akash Chowdhury
+        </div>
+
+    </div>
+
+</body>
+</html>
